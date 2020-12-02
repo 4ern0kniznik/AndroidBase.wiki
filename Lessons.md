@@ -1,6 +1,7 @@
 GB Android_1
 
 Урок_1
+
 Вебинар - https://d2xzmw6cctk25h.cloudfront.net/record/49037/attachment/264657b223ceba1b697d70d62245f57d.mp4
 
 Методичка - https://docs.google.com/document/d/18Y93WN1-1JGPtsoNk9SiWkNgZcPi2qX_6D_Gkz825AQ/edit#
