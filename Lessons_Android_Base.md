@@ -30,3 +30,21 @@
 ### Методичка - https://docs.google.com/document/d/1Fr618qFnUA9v2re-R1MZbGNCOx6JBKLOT-xA8NLHtwQ/edit
 ### Презентация - https://docs.google.com/presentation/d/1UmeEd1zN_mfnVF81KHSe5qIskLdon2tatf3Sk2S7X68/edit#slide=id.g464f6fc44a_10_7
 ### Практическое задание - https://docs.google.com/document/d/1rNvT_t2F2ng7BtN9UOBFn9zjw9yuWcPADgp6BEMJUkk/edit
+
+# Урок_6
+### Вебинар - https://d2xzmw6cctk25h.cloudfront.net/record/50324/attachment/38ebdc61ba6e2e1753fdf6c83ab36219.mp4
+### Методичка - https://docs.google.com/document/d/1OQtQNkxWGKaetnAMOb1IcKMB2K52XfS_Uo0N7P2-0wo/edit
+### Презентация - https://docs.google.com/presentation/d/1xbWjhPDBR2GV_t9fBuy1KSdVMB_qRoav4-SHyfwSfLQ/edit#slide=id.g464f6fc44a_10_7
+### Практическое задание - https://docs.google.com/document/d/1uxWTT58johFkfEIrJpzwI8ZfvMoOcUvp0IEH4P3dzn4/edit
+
+# Урок_7
+### Вебинар - https://d2xzmw6cctk25h.cloudfront.net/record/50591/attachment/2e2bd5b4704fb0068deb379f79c0c64d.mp4
+### Методичка - https://docs.google.com/document/d/1wK24DnO1B4GPFc4yql9L9sSi4LY3O7GqfUmf5gNavqo/edit
+### Презентация - https://docs.google.com/presentation/d/1RK8hjOdEf_LTtslHkmf-E9MmNTFvfXMhwTm9aX4OPME/edit#slide=id.g5c7ae397e2_0_2
+### Практическое задание - https://docs.google.com/document/d/1npbxMWAaqhZL7r6VWmN8mAS_7MleIXy1bY8LALuXieY/edit#
+
+# Урок_8
+### Вебинар - https://d2xzmw6cctk25h.cloudfront.net/record/50876/attachment/81b58010c7423f14f16a8bde1227711b.mp4
+### Методичка - https://docs.google.com/document/d/1IW1Z1mpYuH_d6U4891IBzP8Oyy7_voWoaI1SQFI7wC8/edit
+### Презентация - https://docs.google.com/presentation/d/1efyErWnfeGM7I2pRnVqczGUS-6QpUe_XtB0srg0u7l4/edit#slide=id.g464f6fc44a_10_7
+### Практическое задание - https://docs.google.com/document/d/15c2o4fWAQQmsj5aFX0fWZ5TcXTgMncSpAkkTEu7jgD0/edit#
